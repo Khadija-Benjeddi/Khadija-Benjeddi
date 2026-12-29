@@ -1,21 +1,21 @@
 # Hi, I'm Khadija Benjeddi 👋
 
 Computer Science student at EST Khenifra, Morocco.
-I build desktop applications and I'm currently improving my skills in software development.
+I build web and business applications, and I'm currently improving my skills in software development.
 
 ### 🛠️ Tech Stack
-- **Languages:** C, Java, Python, JavaScript, HTML, CSS
-- **Frameworks & Concepts:** JEE, OOP
+- **Languages:** C, Java, Python, JavaScript, HTML, CSS, XML
+- **Frameworks & Concepts:** JEE, Odoo, OOP
 - **Database:** MySQL
 - **Tools:** Git, GitHub, NetBeans
 
 ### 📂 Featured Projects
-- **Library Management System** — Desktop application to manage books, members, and borrowing operations
-- **Restaurant Management System** — Group project for managing restaurant operations
+- **Library Management System** — Odoo module for managing books, authors, categories, rentals, and borrowing operations
+- **Restaurant Management System** — JEE group project, I developed the dishes management module with image handling
 
 ### 🌱 Currently Learning
-- Object-Oriented Programming
-- Database design
+- Java EE
+- Odoo development
 - Clean and organized code
 
 ### 📫 Contact
