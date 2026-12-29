@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Khadija Benjeddi 👋
 
-<!--
-**Khadija-Benjeddi/Khadija-Benjeddi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at EST Khenifra, Morocco.
+I build desktop applications and I'm currently improving my skills in software development.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Languages:** C, Java, Python, JavaScript, HTML, CSS
+- **Frameworks & Concepts:** JEE, OOP
+- **Database:** MySQL
+- **Tools:** Git, GitHub, NetBeans
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- **Library Management System** — Desktop application to manage books, members, and borrowing operations
+- **Restaurant Management System** — Group project for managing restaurant operations
+
+### 🌱 Currently Learning
+- Object-Oriented Programming
+- Database design
+- Clean and organized code
+
+### 📫 Contact
+- GitHub: @khadija-benjeddi
